@@ -12,7 +12,7 @@
   <a class="skip" href="#main">本文へ移動</a>
   <header class="site-top">
     <div class="nav-inner">
-      <a class="wordmark" href="{{ '/' | relative_url }}"><span class="brand-name">anno</span><span class="brand-sub">国語研共同研究プロジェクト</span></a>
+      <a class="wordmark" href="{{ '/' | relative_url }}">anno</a>
       <nav aria-label="プロジェクト" class="primary-nav">
         <a href="{{ '/' | relative_url }}"{% if page.anno_home %} aria-current="page"{% endif %}>成果一覧</a>
         <a href="{{ '/NINJAL4.html' | relative_url }}"{% if page.url == '/NINJAL4.html' %} aria-current="page"{% endif %}>第4期</a>
@@ -24,64 +24,28 @@
   </header>
   <main id="main" class="shell">
     {% if page.anno_home %}
-    <section class="hero" aria-labelledby="page-title">
-      <div class="hero-content">
-        <p class="eyebrow">国立国語研究所・アノテーション研究</p>
-        <h1 id="page-title">アノテーションデータ</h1>
-        <p class="subtitle">Annotation Data &amp; Research Resources</p>
-        <p class="hero-lead">日本語のコーパス、語彙資源、統語・意味アノテーション、読み時間・視線計測データと関連研究成果。</p>
-        <div class="hero-links">
-          <a class="button primary" href="#resources">成果物を探す <span aria-hidden="true">↓</span></a>
-          <a class="button secondary" href="https://researchmap.jp/read0072010">researchmap</a>
-        </div>
-      </div>
-      <div class="hero-meta">
-        <p class="meta-label">共同研究プロジェクト</p>
-        <p class="meta-value">2009–2028</p>
-        <p class="meta-note">第2期・第3期・第4期</p>
-        <div class="meta-rule"></div>
-        <a href="https://www.ninjal.ac.jp/">国立国語研究所</a>
-        <a href="https://www2.ninjal.ac.jp/alsc/">次世代言語科学研究センター</a>
-      </div>
-    </section>
-    <section class="featured" aria-labelledby="featured-title">
-      <div class="section-heading"><h2 id="featured-title">主要な研究資源</h2><a href="#resources">すべての成果へ ↓</a></div>
-      <div class="resource-grid">
-        <article class="resource-card">
-          <span class="category">視線・読み時間</span>
-          <h3>N-EyeTrack</h3>
-          <p>日本語新聞記事の自然読解に関する視線計測データ。原文を含まないスタンドオフ形式。</p>
-          <div class="resource-links"><a href="https://github.com/masayu-a/N-EyeTrack">GitHub</a><a href="https://github.com/masayu-a/N-EyeTrack/releases">データ配布</a></div>
-          <a class="doi-badge" href="https://doi.org/10.5281/zenodo.25734801"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25734801.svg" alt="Zenodo DOI: 10.5281/zenodo.25734801" width="234" height="20"><span class="doi-text">Zenodo DOI: 10.5281/zenodo.25734801</span></a>
-        </article>
-        <article class="resource-card">
-          <span class="category">語彙・意味</span>
-          <h3>分類語彙表 (WLSP)</h3>
-          <p>意味分類データベースと語彙評定、UniDic対応表、コーパスへの分類番号付与。</p>
-          <div class="resource-links"><a href="https://github.com/masayu-a/WLSP">GitHub</a><a href="https://cradle.ninjal.ac.jp/wlsp/">Cradle</a></div>
-        </article>
-        <article class="resource-card">
-          <span class="category">統語</span>
-          <h3>Universal Dependencies</h3>
-          <p>日本語の依存構造アノテーション、短単位・長単位および日常会話コーパス。</p>
-          <div class="resource-links"><a href="https://universaldependencies.org/#japanese-treebanks">UD Japanese</a><a href="https://masayu-a.github.io/UD_Japanese-docs/">日本語資料</a></div>
-        </article>
-        <article class="resource-card">
-          <span class="category">大規模コーパス</span>
-          <h3>NWJC</h3>
-          <p>国語研日本語ウェブコーパスに基づく語彙頻度、単語分散表現と事前学習モデル。</p>
-          <div class="resource-links"><a href="https://github.com/masayu-a/NWJC">GitHub</a><a href="https://github.com/masayu-a/NWJC/tree/master/NWJC2vec">NWJC2vec</a></div>
-        </article>
-      </div>
+    <header class="page-heading">
+      <h1 id="page-title">アノテーションデータ</h1>
+      <p class="subtitle" lang="en">Annotation Data and Research Resources</p>
+      <p class="affiliation"><a href="https://www.ninjal.ac.jp/">国立国語研究所</a> 共同研究プロジェクト（2009–2028）</p>
+    </header>
+    <section class="quick-links" aria-labelledby="featured-title">
+      <h2 id="featured-title">主な公開資源</h2>
+      <dl class="resource-index">
+        <div><dt>N-EyeTrack</dt><dd><a href="https://github.com/masayu-a/N-EyeTrack">GitHub</a> · <a href="https://github.com/masayu-a/N-EyeTrack/releases">データ配布</a> · <a class="doi-badge" href="https://doi.org/10.5281/zenodo.25734801"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25734801.svg" alt="Zenodo DOI: 10.5281/zenodo.25734801" width="234" height="20"><span class="doi-text">Zenodo DOI: 10.5281/zenodo.25734801</span></a></dd></div>
+        <div><dt>分類語彙表（WLSP）</dt><dd><a href="https://github.com/masayu-a/WLSP">GitHub</a> · <a href="https://cradle.ninjal.ac.jp/wlsp/">Cradle</a></dd></div>
+        <div><dt>Universal Dependencies</dt><dd><a href="https://universaldependencies.org/#japanese-treebanks">UD Japanese</a> · <a href="https://masayu-a.github.io/UD_Japanese-docs/">日本語資料</a></dd></div>
+        <div><dt>NWJC</dt><dd><a href="https://github.com/masayu-a/NWJC">GitHub</a> · <a href="https://github.com/masayu-a/NWJC/tree/master/NWJC2vec">NWJC2vec</a></dd></div>
+      </dl>
     </section>
     {% endif %}
     <div class="content-shell" id="resources">
       <aside class="side" aria-label="ページ内ナビゲーション">
-        <div class="side-inner">
-          <div class="side-label">このページの目次</div>
+        <details class="side-inner" open>
+          <summary class="side-label">目次</summary>
           <nav id="toc" aria-label="目次"></nav>
           <noscript><p>JavaScript が無効でも本文は閲覧できます。</p></noscript>
-        </div>
+        </details>
       </aside>
       <div class="main-column">
         <section class="search-panel" id="search-panel" hidden aria-label="成果物を検索">
@@ -98,11 +62,10 @@
   </main>
   <footer class="site-footer">
     <div class="footer-inner">
-      <div><strong>anno</strong><p>国語研共同研究プロジェクト「アノテーション」</p></div>
-      <div class="footer-links"><a href="https://github.com/masayu-a/anno">GitHub</a><a href="https://researchmap.jp/read0072010">researchmap</a><a href="https://www.ninjal.ac.jp/">国立国語研究所</a></div>
+      <div><p>国語研共同研究プロジェクト「アノテーション」</p></div>
+      <div class="footer-links"><a href="https://github.com/masayu-a/anno">GitHub</a><a href="https://researchmap.jp/read0072010">researchmap</a><a href="https://www.ninjal.ac.jp/">国立国語研究所</a><a href="https://www2.ninjal.ac.jp/alsc/">次世代言語科学研究センター</a><a href="#main">ページ上部へ</a></div>
       <p class="brand-notice">GitHub のマークは GitHub, Inc. の商標です。配布先を示す目的で使用しています。Zenodo DOI バッジは Zenodo 提供のものです。DOI・ACL Anthology・PDF はリンク先の種別を示す文字バッジです。各資源の引用・利用条件は配布元をご確認ください。</p>
     </div>
   </footer>
-  <a class="back-top" href="#main" aria-label="ページ上部へ">↑</a>
 </body>
 </html>

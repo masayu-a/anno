@@ -1,102 +1,133 @@
-:root{
- color-scheme:light; --ink:#203048; --navy:#192d48; --muted:#5b6a7d; --blue:#174f81;
- --accent:#19758c; --line:#dce4ec; --wash:#f3f6f9; --white:#fff;
+/* anno: a quiet, text-first research resource catalogue. */
+:root {
+  color-scheme: light;
+  --ink: #252a2e;
+  --muted: #5d6268;
+  --navy: #243f59;
+  --blue: #214f83;
+  --line: #d4d8dc;
+  --wash: #f7f8f9;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:94px}
-body{margin:0;background:var(--wash);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;font-size:16px;line-height:1.76}
-a{color:var(--blue);text-decoration:underline;text-underline-offset:.19em;overflow-wrap:anywhere}
-a:hover{color:#0d6271}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #188fa4;outline-offset:3px}
-.skip{position:absolute;left:12px;top:-100px;background:#fff;padding:8px 16px;z-index:100}.skip:focus{top:10px}
-.site-top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
-.nav-inner{max-width:1360px;margin:auto;padding:14px 36px;display:flex;align-items:center;gap:30px;min-height:72px}
-.wordmark{display:flex;align-items:center;gap:16px;flex-shrink:0;color:var(--navy);text-decoration:none}
-.brand-name{font-size:32px;line-height:1.1;font-weight:750;letter-spacing:-.055em}
-.brand-sub{font-size:12px;color:var(--muted);border-left:1px solid var(--line);padding-left:16px;line-height:1.6}
-.primary-nav{display:flex;gap:22px;margin-left:auto;align-items:center}
-.primary-nav a,.header-github{font-size:14px;font-weight:650;text-decoration:none;white-space:nowrap}
-.primary-nav a[aria-current="page"]{color:var(--accent);border-bottom:2px solid var(--accent)}
-.header-github{background:#fff;border:1px solid var(--line);padding:5px 12px;border-radius:6px}
-.shell{max-width:1360px;margin:0 auto;padding:28px 36px 56px}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:36px;padding:44px 48px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px}
-.eyebrow{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.06em;margin:0 0 12px}
-.hero h1{font-size:clamp(30px,4vw,48px);line-height:1.3;margin:0;color:var(--navy);letter-spacing:-.04em}
-.subtitle{font-size:17px;margin:9px 0 24px;color:var(--muted)}
-.hero-lead{font-size:17px;max-width:620px;margin:0 0 25px}
-.hero-links{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:10px 17px;border-radius:6px;font-size:14px;font-weight:650;text-decoration:none;border:1px solid var(--line)}
-.button.primary{background:var(--navy);color:#fff;border-color:var(--navy)}.button.primary:hover{background:#245578}
-.button.secondary{color:var(--blue);background:white}
-.hero-meta{border-left:1px solid var(--line);padding:12px 0 12px 32px;align-self:center}
-.meta-label{font-size:12px;color:var(--muted);font-weight:700;margin:0 0 3px}.meta-value{font-size:32px;letter-spacing:-.04em;color:var(--navy);font-weight:700;margin:0;line-height:1.3}.meta-note{margin:5px 0;color:var(--muted);font-size:14px}.meta-rule{border-top:1px solid var(--line);margin:18px 0}.hero-meta a{display:block;font-size:14px}
-.featured{margin:32px 0 36px}.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:15px;margin-bottom:14px}.section-heading h2{margin:0;font-size:22px;color:var(--navy)}.section-heading>a{font-size:14px;font-weight:600}
-.resource-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.resource-card{display:flex;flex-direction:column;min-width:0;min-height:215px;background:white;border:1px solid var(--line);border-radius:9px;padding:19px}
-.category{font-size:12px;color:#12647b;font-weight:700}
-.resource-card h3{font-size:18px;color:var(--navy);line-height:1.35;margin:7px 0 9px;overflow-wrap:anywhere}
-.resource-card p{font-size:13px;line-height:1.75;color:var(--muted);margin:0 0 14px;flex:1}
-.resource-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:auto}
-.resource-links a{display:inline-block;background:#f4f7fa;border:1px solid #e1e7ee;padding:5px 9px;border-radius:5px;text-decoration:none;font-weight:600;font-size:12px}
-.doi-badge{display:block;font-size:10px;line-height:1.45;margin-top:9px}.doi-badge img{display:block;max-width:100%;height:auto;object-fit:contain;object-position:left}.doi-text{display:block;margin-top:3px}
-.content-shell{display:grid;grid-template-columns:245px minmax(0,1fr);gap:24px;align-items:start}
-.side{min-width:0;position:sticky;top:94px}
-.side-inner{background:#fff;border:1px solid var(--line);border-radius:9px;max-height:calc(100dvh - 120px);overflow:auto;padding:20px 16px}
-.side-label{font-weight:700;font-size:14px;color:var(--navy);margin:0 0 11px;padding-left:8px}
-#toc a{display:block;text-decoration:none;color:var(--muted);font-size:12px;padding:5px 7px;border-radius:4px;line-height:1.5;overflow-wrap:anywhere}
-#toc a[data-level="2"]{font-weight:700;color:var(--navy);margin-top:8px}
-#toc a[data-level="3"]{padding-left:15px}#toc a[data-level="4"]{padding-left:27px}
-#toc a:hover,#toc a.active{background:#eaf3f5;color:#165e71}
-.main-column{min-width:0}.article,.search-panel{background:white;border:1px solid var(--line);border-radius:9px;padding:30px 36px}
-.search-panel{margin-bottom:18px;padding:18px 26px}.search-panel[hidden]{display:none}
-.search-panel label{font-size:14px;font-weight:700;display:block;margin-bottom:8px;color:var(--navy)}
-.search-row{display:flex;gap:9px;align-items:center}.search-row input{width:100%;min-width:0;font:inherit;font-size:14px;line-height:1.5;border:1px solid #a9b8c9;border-radius:6px;padding:11px 13px;background:#fff;color:var(--ink)}.search-row button{background:white;color:var(--blue);border:1px solid var(--line);border-radius:4px;padding:8px 12px;white-space:nowrap;cursor:pointer}
-.search-status:empty{display:none}.search-status{font-size:13px;color:var(--muted);margin:9px 0 0}.search-results{margin:8px 0 0;padding:0;list-style:none}.search-results li{border-top:1px solid var(--line);padding:9px 0;font-size:13px}.search-results a{text-decoration:none}
-.article h1,.article h2,.article h3,.article h4{line-height:1.45;color:var(--navy);overflow-wrap:anywhere;scroll-margin-top:94px}
-.article h1{font-size:30px;margin:0 0 24px}.article h2{font-size:24px;margin:36px 0 16px;padding-bottom:9px;border-bottom:2px solid #b8d2dc}.article h2:first-child{margin-top:0}
-.article h3{font-size:20px;margin:30px 0 12px;padding-left:12px;border-left:3px solid var(--accent)}
-.article h4{font-size:16px;margin:24px 0 10px}
-.article p{margin:10px 0 14px}.article ul,.article ol{margin:8px 0 16px;padding-left:1.5em}.article li{margin:5px 0}.article li>ul{margin:4px 0 8px}.article li::marker{color:#788c9f}
-.article blockquote{margin:16px 0;padding:10px 18px;font-size:14px;background:#f5f7fa;border-left:3px solid #bdcbd8;color:#475569}.article blockquote p{margin:0}
-.article hr{border:0;border-top:1px solid var(--line);margin:36px 0}
-.article img,.article iframe{max-width:100%}.article table{border-collapse:collapse;display:block;max-width:100%;overflow-x:auto}.article td,.article th{border:1px solid var(--line);padding:8px}.article pre{overflow:auto;background:#f5f7fa;padding:14px}
-.article code{font-size:.9em}
-a[href^="https://github.com/"]::before{content:"";display:inline-block;width:16px;height:16px;background:url("mark-github-16.svg") no-repeat center/contain;margin-right:.38em;vertical-align:-.13em;flex-shrink:0}
-.site-footer{background:#fff;border-top:1px solid var(--line);padding:28px 36px}
-.footer-inner{max-width:1288px;margin:auto;display:grid;grid-template-columns:1fr auto;gap:10px 30px}.footer-inner strong{font-size:22px;color:var(--navy)}.footer-inner p{font-size:13px;color:var(--muted);margin:0}.footer-links{display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:13px}.brand-notice{grid-column:1/-1;border-top:1px solid var(--line);padding-top:13px}
-.back-top{position:fixed;bottom:20px;right:20px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;display:grid;place-items:center;font-size:20px;box-shadow:0 2px 8px #192d4810}
-@media(max-width:1050px){.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav-inner{gap:15px}.brand-sub{display:none}.hero{padding:32px;grid-template-columns:minmax(0,1fr) 225px}.hero-meta{padding-left:24px}.content-shell{grid-template-columns:210px minmax(0,1fr);gap:16px}.article{padding:26px}.resource-card{min-height:185px}}
-@media(max-width:700px){html{scroll-padding-top:16px}.site-top{position:static}.nav-inner{padding:12px 16px;flex-wrap:wrap;gap:12px}.wordmark{margin-right:auto}.header-github{order:1}.primary-nav{order:2;width:100%;margin:0;justify-content:space-between;gap:10px}.shell{padding:14px 12px 34px}.hero{display:block;padding:24px 20px}.hero-meta{border-left:0;border-top:1px solid var(--line);margin-top:25px;padding:20px 0 0}.hero h1{font-size:31px}.hero-lead{font-size:15px}.subtitle{font-size:14px}.hero-meta a{display:inline-block;margin-right:12px}.meta-value{font-size:25px}.featured{margin:22px 0}.resource-grid{gap:9px}.resource-card{padding:14px}.resource-card h3{font-size:16px}.resource-card p{font-size:12px}.section-heading h2{font-size:19px}.section-heading>a{font-size:12px}.content-shell{display:block}.side{position:static;margin-bottom:14px}.side-inner{max-height:235px;padding:12px 15px}.article{padding:20px 17px}.article h2{font-size:21px}.article h3{font-size:18px}.search-panel{padding:14px 16px}.footer-inner{display:block}.footer-links{margin:14px 0}.site-footer{padding:20px}.back-top{bottom:12px;right:12px}.article h1,.article h2,.article h3,.article h4{scroll-margin-top:16px}}
-@media(max-width:370px){.resource-grid{grid-template-columns:1fr}.resource-card{min-height:0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.site-top,.side,.search-panel,.hero-links,.back-top,.featured{display:none}.shell{padding:0}.content-shell{display:block}.article,.hero{border:none;padding:0}.hero{display:block}.hero-meta{display:none}.site-footer{padding:0}}
-
-[hidden]{display:none!important}
-.article :target{background:#f0f7f8;outline:2px solid #86b8c2;outline-offset:4px}
-
-/* Destination labels, not third-party logos. All DOI resolvers use the same label. */
+* { box-sizing: border-box; }
+html { scroll-padding-top: 24px; }
+body {
+  margin: 0; background: white; color: var(--ink);
+  font: 15px/1.78 system-ui, -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+}
+a { color: var(--blue); text-decoration: underline; text-underline-offset: .15em; overflow-wrap: anywhere; }
+a:hover { color: #133450; text-decoration-thickness: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid #3c7399; outline-offset: 3px; }
+[hidden] { display: none !important; }
+.skip { position: absolute; top: -100px; left: 10px; background: white; padding: 6px 12px; z-index: 20; }
+.skip:focus { top: 10px; }
+.site-top { border-top: 4px solid var(--navy); border-bottom: 1px solid var(--line); }
+.nav-inner { max-width: 1120px; margin: auto; padding: 11px 28px; display: flex; align-items: baseline; gap: 28px; }
+.wordmark { color: var(--navy); font-family: Georgia, "Times New Roman", serif; font-size: 23px; font-weight: bold; line-height: 1.2; text-decoration: none; }
+.primary-nav { display: flex; align-items: baseline; gap: 23px; flex: 1; }
+.primary-nav a, .header-github { font-size: 13px; white-space: nowrap; }
+.primary-nav a[aria-current="page"] { color: var(--ink); font-weight: 650; text-decoration: none; }
+.header-github { margin-left: auto; }
+.shell { max-width: 1120px; margin: auto; padding: 29px 28px 52px; }
+.page-heading { padding-bottom: 17px; border-bottom: 1px solid var(--line); }
+.page-heading h1 { margin: 0; font-size: 31px; line-height: 1.35; font-weight: 650; letter-spacing: .02em; }
+.subtitle { font: 17px/1.55 Georgia, "Times New Roman", serif; margin: 5px 0 8px; color: var(--muted); }
+.affiliation { margin: 0; color: var(--muted); font-size: 13px; }
+.quick-links { margin: 22px 0 32px; }
+.quick-links h2 { font-size: 15px; margin: 0 0 7px; font-weight: 650; }
+.resource-index { margin: 0; border-top: 1px solid var(--line); }
+.resource-index > div { display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: baseline; border-bottom: 1px solid #e7e9eb; padding: 6px 0; gap: 10px; }
+.resource-index dt { font-size: 14px; font-weight: 650; }
+.resource-index dd { margin: 0; font-size: 13px; min-width: 0; }
+.doi-badge { display: inline-block; vertical-align: middle; max-width: 100%; font-size: 11px; line-height: 1.4; }
+.doi-badge img { vertical-align: middle; display: inline-block; max-width: 100%; height: auto; }
+.doi-text { display: inline; }
+.content-shell { display: grid; grid-template-columns: 198px minmax(0, 1fr); gap: 32px; align-items: start; }
+.side { min-width: 0; position: sticky; top: 24px; }
+.side-inner { max-height: calc(100dvh - 48px); overflow: auto; padding: 2px 15px 9px 0; border-right: 1px solid var(--line); }
+.side-label { color: var(--ink); font-size: 14px; font-weight: 650; margin-bottom: 9px; cursor: pointer; }
+#toc a { display: block; text-decoration: none; color: var(--muted); font-size: 12px; line-height: 1.5; padding: 4px 3px; overflow-wrap: anywhere; }
+#toc a[data-level="2"] { color: var(--navy); font-weight: 650; margin-top: 8px; }
+#toc a[data-level="3"] { padding-left: 12px; }
+#toc a[data-level="4"] { padding-left: 23px; }
+#toc a:hover, #toc a.active { color: var(--blue); text-decoration: underline; }
+.main-column { min-width: 0; }
+.search-panel { border-bottom: 1px solid var(--line); padding: 0 0 16px; margin: 0 0 24px; }
+.search-panel label { display: block; font-weight: 650; font-size: 13px; margin-bottom: 5px; }
+.search-row { display: flex; align-items: center; gap: 8px; }
+.search-row input { border: 1px solid #aeb5bc; background: white; color: var(--ink); font: inherit; line-height: 1.5; padding: 7px 9px; border-radius: 2px; min-width: 0; width: min(100%, 440px); }
+.search-row button { border: 1px solid var(--line); border-radius: 2px; padding: 5px 9px; font: inherit; font-size: 12px; background: white; color: var(--blue); cursor: pointer; white-space: nowrap; }
+.search-status { font-size: 12px; color: var(--muted); margin: 6px 0 0; }
+.search-status:empty { display: none; }
+.search-results { margin: 8px 0 0; padding: 0; list-style: none; }
+.search-results li { border-top: 1px dotted var(--line); padding: 6px 0; font-size: 13px; }
+.article h1, .article h2, .article h3, .article h4 { color: var(--ink); line-height: 1.45; overflow-wrap: anywhere; scroll-margin-top: 24px; }
+.article h1 { margin: 0 0 20px; font-size: 25px; font-weight: 650; }
+.article h2 { margin: 34px 0 13px; font-size: 22px; font-weight: 650; border-bottom: 1px solid #8497a9; padding-bottom: 5px; }
+.article h2:first-child { margin-top: 0; }
+.article h3 { margin: 24px 0 9px; font-size: 17px; font-weight: 650; color: var(--navy); }
+.article h4 { margin: 18px 0 7px; font-size: 15px; font-weight: 650; }
+.article p { margin: 8px 0 12px; }
+.article ul, .article ol { padding-left: 1.45em; margin: 6px 0 13px; }
+.article li { margin: 3px 0; }
+.article li > ul, .article li > ol { margin: 3px 0 7px; }
+.article li::marker { color: #777; }
+.article blockquote { margin: 10px 0; border-left: 2px solid var(--line); padding: 4px 12px; color: var(--muted); font-size: 14px; }
+.article blockquote p { margin: 0; }
+.article hr { border: 0; border-top: 1px solid var(--line); margin: 29px 0; }
+.article img, .article iframe { max-width: 100%; }
+.article table { border-collapse: collapse; max-width: 100%; display: block; overflow-x: auto; }
+.article td, .article th { border: 1px solid var(--line); padding: 6px 8px; }
+.article pre { overflow: auto; background: var(--wash); padding: 12px; }
+.article code { font-size: .9em; }
+/* Compact citation: ordinary bibliographic lines, no card backgrounds. */
+.article li.has-paper { margin: 5px 0; }
+.article blockquote.paper-quote { border: 0; padding: 0 0 0 12px; margin: 5px 0 10px; color: inherit; }
+.paper-entry { padding: 2px 0 3px; scroll-margin-top: 24px; }
+.paper-title { font-size: 14px; font-weight: 600; line-height: 1.55; overflow-wrap: anywhere; }
+.paper-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 8px; color: var(--muted); font-size: 12px; line-height: 1.5; margin-top: 2px; }
+.paper-details { color: var(--muted); font-size: 11px; line-height: 1.55; margin-top: 2px; }
+.paper-details summary { cursor: pointer; color: var(--blue); width: max-content; }
+.paper-full { padding: 5px 0 5px 10px; margin: 4px 0; border-left: 1px solid var(--line); overflow-wrap: anywhere; }
+.paper-link { display: inline-block; font-size: 10px; line-height: 1.5; padding: 0 4px; border: 1px solid #aeb9c4; border-radius: 2px; color: #385772; text-decoration: none; white-space: nowrap; }
+.paper-link:hover { text-decoration: underline; }
+.paper-link[href*="aclanthology.org/"] { border-color: #c6abab; color: #854444; }
+.paper-link[href$=".pdf"], .paper-link[href$="/_pdf"] { border-color: #b8bdc2; color: #555; }
+a[href^="https://github.com/"]::before { content: ""; display: inline-block; width: 14px; height: 14px; background: url("mark-github-16.svg") no-repeat center/contain; vertical-align: -.12em; margin-right: .3em; }
 a:is([href^="https://doi.org/"],[href^="http://doi.org/"],[href^="https://dx.doi.org/"],[href^="http://dx.doi.org/"]):not(.doi-badge):not(.paper-link)::after,
 a:is([href^="https://aclanthology.org/"],[href^="http://aclanthology.org/"],[href^="https://www.aclanthology.org/"]):not(.paper-link)::after,
-a:is([href$=".pdf"],[href$="/_pdf"]):not(.paper-link):not([href^="https://github.com/"]):not([href^="https://aclanthology.org/"])::after{
-  display:inline-block;vertical-align:.08em;margin-left:.4em;padding:0 .4em;
-  border:1px solid #afcbd4;border-radius:4px;background:#edf6f8;color:#16596c;
-  font-size:10px;font-weight:700;line-height:1.55;letter-spacing:.015em;text-decoration:none;white-space:nowrap;
+a:is([href$=".pdf"],[href$="/_pdf"]):not(.paper-link):not([href^="https://github.com/"]):not([href^="https://aclanthology.org/"])::after {
+  display: inline-block; margin-left: .4em; padding: 0 4px; border: 1px solid #aeb9c4;
+  border-radius: 2px; color: #385772; font-size: 10px; line-height: 1.5; vertical-align: .08em;
+  text-decoration: none; white-space: nowrap;
 }
-a:is([href^="https://doi.org/"],[href^="http://doi.org/"],[href^="https://dx.doi.org/"],[href^="http://dx.doi.org/"]):not(.doi-badge):not(.paper-link)::after{content:"DOI"}
-a:is([href^="https://doi.org/10.5281/zenodo."],[href^="http://doi.org/10.5281/zenodo."]):not(.doi-badge):not(.paper-link)::after{content:"Zenodo DOI"}
-a:is([href^="https://aclanthology.org/"],[href^="http://aclanthology.org/"],[href^="https://www.aclanthology.org/"]):not(.paper-link)::after{content:"ACL Anthology";background:#f8eeee;border-color:#dbb5b5;color:#8c3838}
-a:is([href$=".pdf"],[href$="/_pdf"]):not(.paper-link):not([href^="https://github.com/"]):not([href^="https://aclanthology.org/"])::after{content:"PDF";background:#f4f6f8;border-color:#c6ced8;color:#526279}
-.article li.has-paper{margin:5px 0}
-.article blockquote.paper-quote{margin:5px 0 9px;padding:0;background:none;border:0;color:inherit}
-.paper-entry{margin:0;padding:9px 12px 8px;border-left:2px solid #d2e2e9;background:#fafcfd;border-radius:0 5px 5px 0;scroll-margin-top:94px}
-.paper-title{font-size:14px;font-weight:650;line-height:1.55;color:var(--navy);overflow-wrap:anywhere}
-.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:5px 8px;color:var(--muted);font-size:12px;line-height:1.55;margin-top:4px}
-.paper-link{display:inline-flex;align-items:center;white-space:nowrap;border:1px solid #afcbd4;border-radius:4px;background:#edf6f8;color:#16596c;padding:1px 6px;font-size:11px;font-weight:700;text-decoration:none}
-.paper-link[href*="aclanthology.org/"]{background:#f8eeee;border-color:#dbb5b5;color:#8c3838}
-.paper-link[href$=".pdf"],.paper-link[href$="/_pdf"]{background:#f4f6f8;border-color:#c6ced8;color:#526279}
-.paper-link:hover{text-decoration:underline}
-.paper-details{margin-top:3px;font-size:12px;line-height:1.6;color:var(--muted)}
-.paper-details summary{cursor:pointer;width:max-content;color:var(--blue)}
-.paper-full{margin:6px 0 2px;padding:8px 10px;background:#fff;border:1px solid var(--line);border-radius:4px;overflow-wrap:anywhere}
-@media(max-width:700px){.paper-entry{padding:8px 9px;scroll-margin-top:16px}.paper-title{font-size:13px}.paper-meta{font-size:11px}}
-@media print{.paper-details{display:block}.paper-details>.paper-full{display:block}}
+a:is([href^="https://doi.org/"],[href^="http://doi.org/"],[href^="https://dx.doi.org/"],[href^="http://dx.doi.org/"]):not(.doi-badge):not(.paper-link)::after { content: "DOI"; }
+a:is([href^="https://doi.org/10.5281/zenodo."],[href^="http://doi.org/10.5281/zenodo."]):not(.doi-badge):not(.paper-link)::after { content: "Zenodo DOI"; }
+a:is([href^="https://aclanthology.org/"],[href^="http://aclanthology.org/"],[href^="https://www.aclanthology.org/"]):not(.paper-link)::after { content: "ACL Anthology"; border-color: #c6abab; color: #854444; }
+a:is([href$=".pdf"],[href$="/_pdf"]):not(.paper-link):not([href^="https://github.com/"]):not([href^="https://aclanthology.org/"])::after { content: "PDF"; color: #555; border-color: #b8bdc2; }
+.site-footer { border-top: 1px solid var(--line); padding: 20px 28px; font-size: 12px; color: var(--muted); }
+.footer-inner { max-width: 1064px; margin: auto; }
+.footer-inner p { margin: 0 0 5px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 4px 0 9px; }
+.brand-notice { font-size: 11px; }
+.article :target { outline: 1px solid #8eabbc; outline-offset: 4px; background: #f5f8fa; }
+@media (max-width: 760px) {
+  .nav-inner { padding: 10px 17px; flex-wrap: wrap; column-gap: 18px; row-gap: 7px; }
+  .primary-nav { order: 2; gap: 17px; flex: 0 0 100%; white-space: nowrap; }
+  .header-github { margin-left: auto; }
+  .shell { padding: 23px 17px 36px; }
+  .page-heading h1 { font-size: 25px; }
+  .resource-index > div { display: block; padding: 6px 0; }
+  .resource-index dd { padding-top: 2px; }
+  .content-shell { display: block; }
+  .side { position: static; margin-bottom: 18px; }
+  .side-inner { border-right: none; border-bottom: 1px solid var(--line); max-height: 180px; padding: 5px 0; }
+  .article h2 { font-size: 20px; }
+  .article h3 { font-size: 16px; }
+  .site-footer { padding: 16px 17px; }
+}
+@media print {
+  .site-top, .side, .search-panel, .quick-links { display: none; }
+  .shell { max-width: none; padding: 0; }
+  .content-shell { display: block; }
+  .paper-details > .paper-full { display: block; }
+}

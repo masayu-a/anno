@@ -14,6 +14,8 @@
   const article = document.getElementById("article");
   const toc = document.getElementById("toc");
   if (!article || !toc) return;
+  const tocPanel = toc.closest("details");
+  if (tocPanel && window.matchMedia("(max-width: 760px)").matches) tocPanel.open = false;
   // Each marker is added beside the existing citation in Markdown.
   // Without JavaScript, all original citations and URLs are still visible.
   function linkLabel(anchor) {
@@ -106,7 +108,7 @@
   function activeHeading() {
     let current = null;
     tocLinks.forEach(pair => {
-      if (pair[0].getBoundingClientRect().top <= 110) current = pair;
+      if (pair[0].getBoundingClientRect().top <= 45) current = pair;
     });
     tocLinks.forEach(pair => {
       const active = pair === current;
