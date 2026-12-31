@@ -14,6 +14,18 @@ title: Index
 
 プロジェクト期間外に作成されたデータもこちらに掲載します。
 
+### 関連情報
+
+- [浅原正幸 researchmap](https://researchmap.jp/read0072010)（研究業績・研究課題）
+- [総合研究大学院大学 教員詳細](https://www.soken.ac.jp/faculty-directory/detail/jls-asaharamasayuki.html)
+- [国立国語研究所 次世代言語科学研究センター（E3P）](https://www2.ninjal.ac.jp/alsc/)・[研究業績](https://www2.ninjal.ac.jp/alsc/publications/)
+- [GitHub: masayu-a](https://github.com/masayu-a)・[ACL Anthology: Masayuki Asahara](https://aclanthology.org/people/masayuki-asahara/)
+
+各データの配布方法、引用方法およびライセンスは、各配布元の README・利用条件を参照してください。GitHub のリポジトリとデータ本体の配布先が異なる場合があります。
+
+最終更新：2026年12月31日
+
+
 ---
 
 ## 第４期アノテーションプロジェクト成果物
@@ -38,6 +50,11 @@ title: Index
 - [Hiroshi Matsuda, Chunpeng Ma, Masayuki Asahara (2025), "Step-by-step Instructions and a Simple Tabular Output Format Improve the Dependency Parsing Accuracy of LLMs", Proceedings of the 18th International Conference on Parsing Technologies (IWPT, SyntaxFest 2025).](https://aclanthology.org/2025.iwpt-1.2/)
 - [Hiroaki Ozaki, Mai Omura, Kanako Komiya, Masayuki Asahara, Toshinobu Ogiso (2025), "Structure Modeling Approach for UD Parsing of Historical Modern Japanese", The 1st Joint Workshop on Large Language Models and Structure Modeling (ACL 2025).](https://doi.org/10.18653/v1/2025.xllm-1.12)
 
+- [Hiroaki Ozaki, Kanako Komiya, Masayuki Asahara, Toshinobu Ogiso (2024), "Long Unit Word Tokenization and Bunsetsu Segmentation of Historical Japanese", ML4AL 2024, pp.48–55.](https://aclanthology.org/2024.ml4al-1.6/)
+- [松田寛・馬春鵬・浅原正幸 (2026)「段階的指示と表形式出力を用いた大規模言語モデルによる依存構造解析」『自然言語処理』33(2), pp.920–956.](https://doi.org/10.5715/jnlp.33.920)
+- 松田寛・浅原正幸 (2026)「多言語統語解析処理のためのMulti-task LoRA SFT方式の評価」[NLP2026 TS2-16](https://www.anlp.jp/proceedings/annual_meeting/2026/index.html)
+
+
 #### その他
 - [日本経済新聞記事オープンコーパス](https://nkbb.nikkei.co.jp/alternative/corpus/)（2023/03/13 公開）
     - [プレスリリース](https://prtimes.jp/main/html/rd/p/000000502.000011115.html)（2023/03/13）
@@ -45,6 +62,9 @@ title: Index
 - [『形容詞の意味・用法の記述的研究』データベース版](http://doi.org/10.15084/00003665)（2022/10/25 公開）
 - [『動詞の意味・用法の記述的研究』データベース版](http://doi.org/10.15084/00003668)（2022/10/25 公開）
 - [ChaKi.NET（OSDN から GitHub に移設）](https://github.com/chakidev/chakinet)（2023/09/12 移設）
+
+- [Kanako Komiya, Taichiro Kobayashi, Masayuki Asahara, Hiroyuki Shinnou (2026), "All-words pronunciation estimation of Japanese homographs", Data & Knowledge Engineering.](https://doi.org/10.1016/j.datak.2025.102537)
+
 
 #### リクルート社
 - [spaCy](https://spacy.io/)
@@ -80,6 +100,7 @@ title: Index
     - [分類語彙表番号-岩波国語辞典語義対応表](https://github.com/masayu-a/WLSP2iwanami)
     - [分類語彙表に対する単語親密度情報・位相情報](https://github.com/masayu-a/WLSP-familiarity)
     - [分類語彙表に対する反対語情報](https://github.com/masayu-a/WLSP-antonym)
+    - [WLSP2UniDic_historical：古典対照分類語彙表分類番号-UniDic語彙素番号対応表](https://github.com/masayu-a/WLSP2UniDic_historical)（2020年、Version 0.8.0、CC BY-NC 4.0）
 
 - アノテーション
     - 『現代日本語書き言葉均衡コーパス』に対する分類語彙表番号アノテーション
@@ -88,9 +109,16 @@ title: Index
         - BCCWJ-WLSP-AUX-OT は『中納言』ダウンロードサイト（<https://bccwj-data.ninjal.ac.jp/>）から形態論情報つきデータが得られます。
     - 『現代日本語書き言葉均衡コーパス』分類語彙表番号自動解析済みデータ（[doi](https://doi.org/10.15084/0002000166)）
         - [BCCWJ-WSD-frequency](https://github.com/masayu-a/BCCWJ-WSD-frequency/)（2024/01/12 公開）
+
+        - Version 2024.10：subLemma 列の修正。BCCWJ 全体・レジスタ別の短単位語彙頻度表（CC BY-NC-ND 4.0）。
+
         - [浅田宗磨・古宮嘉那子・浅原正幸「『現代日本語書き言葉均衡コーパス』に対する分類語彙表番号悉皆付与」NLP2024 (2024)](https://www.anlp.jp/proceedings/annual_meeting/2024/pdf_dir/C10-3.pdf)
         - 自動解析済みデータ BCCWJ-WSD (version 202403)（2024/03/05）を中納言ダウンロードサーバより公開
         - BCCWJ-WSD-PNmeta-frequency（2024/03/07）を中納言ダウンロードサーバより公開
+
+        - [BCCWJ-WSD-PNmeta-frequency](https://github.com/masayu-a/BCCWJ-WSD-PNmeta-frequency)（Version 2024.10）：新聞記事の記事分類別短単位語彙頻度表。
+        - 浅田宗磨・浅原正幸・柏野和佳子 (2026)「『現代日本語書き言葉均衡コーパス』長単位への分類語彙表番号悉皆付与」[NLP2026 Q2-6](https://www.anlp.jp/proceedings/annual_meeting/2026/index.html)
+
     - 『日本語歴史コーパス』に対する分類語彙表番号アノテーション
         - [CHJ-WLSP](https://github.com/masayu-a/CHJ-WLSP)（2023/10/29 公開）
         - [Asahara et al. (2022) "CHJ-WLSP: Annotation of ‘Word List by Semantic Principles’ Labels for the Corpus of Historical Japanese", Proceedings of the Second Workshop on Language Technologies for Historical and Ancient Languages](https://aclanthology.org/2022.lt4hala-1.5)
@@ -103,8 +131,12 @@ title: Index
     - 『多言語母語の日本語学習者横断コーパス』（I-JAS）分類語彙表番号自動解析済みデータ (version 202406)（2024/06/20 公開）
         - 中納言ダウンロードサーバより公開
     - Kanako Komiya, Soma Asada, Masayuki Asahara (2025), "Automatic Tagging of Word Senses for a Large-Scale Historical Japanese Corpus", Digital Humanities Conference 2025 (DH 2025).
-    - Soma Asada, Kanako Komiya, Masayuki Asahara, "Large-Scale Word Sense Tagging in Contemporary Japanese: An All-Words Word Sense Disambiguation Approach for 180 Million Words", Transactions on Asian and Low-Resource Language Information Processing
+    - [Soma Asada, Kanako Komiya, Masayuki Asahara (2026), "Large-Scale Word Sense Tagging in Contemporary Japanese: An All-Words Word Sense Disambiguation Approach for 180 Million Words", Transactions on Asian and Low-Resource Language Information Processing.](https://researchmap.jp/read0072010/published_papers/52246846)
     - [加藤祥・浅原正幸「『日本経済新聞記事オープンコーパス』に対するメタデータと語義情報付与」NLP2024 (2024)](https://www.anlp.jp/proceedings/annual_meeting/2024/pdf_dir/P1-8.pdf)
+
+    - 川崎脩吾・古宮嘉那子・加藤祥・浅原正幸 (2026)「LLMを用いたBabelNetと分類語彙表の語義アラインメント」[NLP2026 Q2-10](https://www.anlp.jp/proceedings/annual_meeting/2026/index.html)
+    - Shugo Kawasaki, Kanako Komiya, Sachi Kato, Masayuki Asahara (2026), "Aligning the Japanese Word List by Semantic Principles with BabelNet: Challenges in Automatic Lexical Resource Alignment", PACLIC 40. [研究者情報（古宮嘉那子）](https://web.tuat.ac.jp/~komiya/komiya.html)
+
 
 #### 比喩表現
 - 『現代日本語書き言葉均衡コーパス』に基づく指標比喩データベース
@@ -117,12 +149,31 @@ title: Index
 - 『現代日本語書き言葉均衡コーパス』に基づく結合比喩データベース
 　　-　Sachi Kato, Rei Kikuchi, Masayuki Asahara, "Expert Annotation and Crowdsourced Ratings of Figurative Expressions: A Study Using BCCWJ-Metaphor: A Cross-Domain Japanese Corpus of Books, Magazines, and Newspapers", Researching and Applying Metaphor 17 (2025/08/07-10)
 - 発表・論文
-    - Hang Zhu, Rowan Hall Maudslay, Kanako Komiya, Sachi Kato, Masayuki Asahara (2025), "Large-Scale Japanese Metaphor Corpus Construction: Expanding BCCWJ-Metaphor with Automated Annotation", Proceedings of PACLIC 39: The 39th Pacific Asia Conference on Language, Information and Computation
+    - [Hang Zhu, Rowan Hall Maudslay, Kanako Komiya, Sachi Kato, Masayuki Asahara (2025), "Large-Scale Japanese Metaphor Corpus Construction: Expanding BCCWJ-Metaphor with Automated Annotation", Proceedings of PACLIC 39, pp.190–199.](https://aclanthology.org/2025.paclic-1.16/)
+
+    - Hang Zhu・小原みと希・菊地礼・古宮嘉那子・浅原正幸・加藤祥 (2026)「分類語彙表に基づく日本語古文比喩表現の自動検出」[NLP2026 B7-16](https://www.anlp.jp/proceedings/annual_meeting/2026/index.html)
+    - 加藤真輝・古宮嘉那子・加藤祥・宇野良子・浅原正幸 (2026)「指標比喩コーパスにおける印象評定情報を用いたLLMの指標比喩の理解能力評価」[NLP2026 Q8-5](https://www.anlp.jp/proceedings/annual_meeting/2026/index.html)
+
 
 #### 時間情報
 - BCCWJ-TimeBank (version 3.0.0)（2023/10/29）中納言ダウンロードサーバより公開
 
+- [Lis Pereira, Fei Cheng, Wan Jou She, Masayuki Asahara, Ichiro Kobayashi (2024), "Prior Knowledge-Guided Adversarial Training", RepL4NLP 2024, pp.51–57.](https://aclanthology.org/2024.repl4nlp-1.5/)
+
+
 ### 認知班
+
+- [N-EyeTrack: Eye-Tracking Data for Japanese Newspaper Reading](https://github.com/masayu-a/N-EyeTrack)（2026年、Version 1.0.0）
+    - 日本語新聞記事の自然読解における視線計測データ。記事原文を含まないスタンドオフ形式で公開。
+    - [GitHub Releases（データ配布）](https://github.com/masayu-a/N-EyeTrack/releases)・[Zenodo DOI: 10.5281/zenodo.25734801](https://doi.org/10.5281/zenodo.25734801)
+    - Asahara, M., Mukai, M., & Yano, M. (2026). N-EyeTrack: Eye-Tracking Data for Japanese Newspaper Reading (Version 1.0.0).
+    - 公開データは CC BY 4.0。新聞記事原文には適用されません。BCCWJ 語彙表・分類語彙表などの元資源の利用条件も併せて確認してください。
+    - [N-EyeTrack ハンズオンセミナー資料](https://github.com/masayu-a/N-EyeTrack-Handson)：データ復元、読み時間分析、言語モデルによるサプライザル・エントロピー計算の実習。
+- [EyeLink による日本語読解実験テンプレート](https://github.com/masayu-a/eyelink_psycholinguistics_template)（CC BY-NC-SA 3.0）
+- [Shinnosuke Isono, Kohei Kajikawa, Yohei Oseki, Masayuki Asahara (2026), "Modeling Memory Effects in a Head-Final Language With Category Locality", Open Mind 10, pp.1359–1393.](https://doi.org/10.1162/OPMI.a.384)
+- 浅原正幸 (2026)「比喩的表現と読み時間について」[NLP2026 Q2-1](https://www.anlp.jp/proceedings/annual_meeting/2026/index.html)
+- 杉本侑嗣・吉田遼・浅原正幸・鄭嫣婷・菅野彰剛・小泉政利・大関洋平 (2026)「BCCWJ-Brain：言語モデル評価のための脳情報処理ベンチマーク」[NLP2026 Q2-22](https://www.anlp.jp/proceedings/annual_meeting/2026/index.html)
+
 - [『現代日本語書き言葉均衡コーパス』に対する読み時間データ](https://github.com/masayu-a/BCCWJ-SPR2)（2022/10/15 公開）
     - [浅原正幸 (2022) 「日本語の語彙力と読み時間について」 言語処理学会第28回年次大会発表論文集 p.p.430-435](https://www.anlp.jp/proceedings/annual_meeting/2022/pdf_dir/D3-2.pdf)
     - [Masayuki Asahara (2022) "Reading Time and Vocabulary Rating in the Japanese Language: Large-Scale Japanese Reading Time Data Collection Using Crowdsourcing", Proceedings of the Thirteenth Language Resources and Evaluation Conference](https://aclanthology.org/2022.lrec-1.555)
@@ -132,12 +183,23 @@ title: Index
     - 浅原 正幸 (2025), 「Bayesian Linear Mixed Model に基づく漢字親密度推定の試み――言語資源としての統計モデルの検討」, 『日本語・日本学研究』, 15号, pp.1–20. 東京外国語大学国際日本研究センター. [【doi】](https://doi.org/10.15026/0002001137)
 - 『現代日本語書き言葉均衡コーパス』に対する印象評定情報付与
     - [加藤祥・浅原正幸 (2022)「『現代日本語書き言葉均衡コーパス』に対する印象評定情報付与」 言語処理学会第28回年次大会発表論文集 p.p.1524-1529](https://www.anlp.jp/proceedings/annual_meeting/2022/pdf_dir/PT3-3.pdf)
-    - Kato and Asahara (2024) "Assigning Impression Rating Information to the 'Balanced Corpus of Contemporary Written Japanese'", Proceedings of PACLIC 38.
+    - [Sachi Kato, Masayuki Asahara (2024), "Assigning Impression Rating Information to the ‘Balanced Corpus of Contemporary Written Japanese’", Proceedings of PACLIC 38, pp.1129–1136.](https://aclanthology.org/2024.paclic-1.108/)
 - 『日本経済新聞記事オープンコーパス』に対する言語受容情報収集
     - [浅原正幸・加藤祥・高松純子 (2023) 「『日本経済新聞記事オープンコーパス』に対する言語受容情報収集」 2023年度日本認知科学会第40回大会 p.p.302-305](https://www.jcss.gr.jp/meetings/jcss2023/proceedings/pdf/JCSS2023_P2-001.pdf)
 - [WLSP-familiarity Version 4.0](https://github.com/masayu-a/WLSP-familiarity)（2024/06/30 公開）
 - [WLSP-SchoolGrade Version 1.0](https://github.com/masayu-a/WLSP-SchoolGrade)（2025/01/01 公開）
+
+    - 語の理解・聴取・読解・発話・書字に関する推定習得年齢・時期（CC BY-NC-SA 3.0）。
+
 - [WLSP-norms Version 1.0](https://github.com/masayu-a/WLSP-norms) (2025/11/10 公開)
+
+    - 語の抽象性・具体性・新しさ・古さ・多義性の評定データ（CC BY-NC-SA 3.0）。
+- 浅原正幸 (2026)「日本語語彙評定データの構築：ベイズ線形混合モデルによる分析」[NLP2026 Q1-1](https://www.anlp.jp/proceedings/annual_meeting/2026/index.html)
+- 加藤祥・浅原正幸 (2026)「『動詞の意味・用法の記述的研究』の電子化と印象評定」『国立国語研究所論集』31, pp.45–59. [研究業績情報](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=200901060758697283)
+- 浅原正幸・加藤真輝・古宮嘉那子・加藤祥 (2026)「テキストの文学性の評価について」[NLP2026 Q6-3](https://www.anlp.jp/proceedings/annual_meeting/2026/index.html)
+- [BCCWJ-OV-tanka](https://github.com/masayu-a/BCCWJ-OV-tanka)：短歌の印象評定および BERTed-BCCWJ の文脈化ベクトル。公開データの短歌本文はマスク済み（CC BY-NC-SA 3.0）。
+    - [浅原正幸・加藤祥 (2020)「BERTed-BCCWJ:多層文脈化単語埋め込み情報を付与した『現代日本語書き言葉均衡コーパス』データ」NLP2020](https://www.anlp.jp/proceedings/annual_meeting/2020/pdf_dir/P2-5.pdf)
+
 
 ### その他
 
@@ -162,12 +224,28 @@ title: Index
 #### 国語研日本語ウェブコーパス
 - [『国語研日本語ウェブコーパス』中納言搭載データ語彙表](http://doi.org/10.15084/00003666)（2022/10/25 公開）
 
+- [NWJC リポジトリ](https://github.com/masayu-a/NWJC)：関連する言語資源の仕様・配布情報。
+    - [NWJC2vec](https://github.com/masayu-a/NWJC/tree/master/NWJC2vec)（2020年9月版）：word2vec・fastText による単語分散表現。[GSK2020-D](https://www.gsk.or.jp/catalog/gsk2020-d)
+    - [NWJC-BERT](https://github.com/masayu-a/NWJC/tree/master/NWJC-BERT)（2020年9月版）：UniDic語彙素単位のBERT事前学習モデル。[GSK2020-E](https://www.gsk.or.jp/catalog/gsk2020-e)
+    - [NWJC-n-gram](https://github.com/masayu-a/NWJC/tree/master/NWJC-n-gram)（2021/01/23版）：文字・単語・形態素の頻度表。[GSK2020-C](https://www.gsk.or.jp/catalog/gsk2020-c/)
+    - 全データが GitHub から直接ダウンロードできるわけではありません。各 README と配布元をご確認ください。
+
+#### 関連するコーパス分析・言語資源
+
+- [jinmoncom2020-data](https://github.com/masayu-a/jinmoncom2020-data)：浅原正幸・加藤祥 (2020)「『日本語歴史コーパス』の文脈化単語埋め込みに基づく意味空間」の関連データ。
+- [Yosuke Takubo, Masayuki Asahara, Makoto Yamazaki (2025), "Analyzing Japanese texts with evaluation of randomness in binary expression", Mathematical Modelling in Linguistics and Text Analysis, pp.81–89.](https://doi.org/10.1075/cilt.370.07tak)
+- 浅原正幸 (2026)「あと1文字で単語をなす文字集合について」[NLP2026 P8-14](https://www.anlp.jp/proceedings/annual_meeting/2026/index.html)
+
+
 #### イベント
 - [Evidence-based Linguistics Workshop](https://masayu-a.github.io/ELW/)
     - [Evidence-based Linguistics Workshop 2022](https://masayu-a.github.io/ELW/ELW2022/)
     - [Evidence-based Linguistics Workshop 2023](https://masayu-a.github.io/ELW/ELW2023/)
     - [Evidence-based Linguistics Workshop 2024](https://masayu-a.github.io/ELW/ELW2024/)
     - [Evidence-based Linguistics Workshop 2025](https://masayu-a.github.io/ELW/ELW2025/)
+
+    - [Evidence-based Linguistics Workshop 2026](https://www.ninjal.ac.jp/events_en/20260914a/)（2026/09/14）
+
 - 「日本語における評価用データセットの構築と利用性の向上」
     - [日本語における評価用データセットの構築と利用性の向上 (JED2022)](https://jedworkshop.github.io/jed2022/)（2022/03/18）
     - [「日本語における評価用データセットの構築と利用性の向上」分科会](https://masayu-a.github.io/ELW/ELW2022/JED.html)（2022/09/07）
@@ -178,6 +256,10 @@ title: Index
     - [言語学フェス2023](https://sites.google.com/view/lingfes2023)（2023/01/28）
     - [言語学フェス2024](https://sites.google.com/view/lingfes2024)（2024/01/20）
     - [言語学フェス2025](https://sites.google.com/view/lingfes2025)（2025/02/01）
+
+    - [言語学フェス2026](https://sites.google.com/view/lingfes2026/)
+    - 言語学フェス2027（2027/03/27–28 開催予定）・[開催情報・過年度アーカイブの公開サイト用リポジトリ](https://github.com/masayu-a/lingfes)
+
 
 #### 科研費： [文体分析を目的としたコーパスの文書情報拡張及びその利用 (2018–2022)](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-18K00634/)
 - [BCCWJ-NDC](https://github.com/masayu-a/BCCWJ-NDC/)（2020/04/10 version 1.0 リリース）
@@ -366,6 +448,10 @@ BCCWJ コアデータサンプルのアノテーション優先順序です。BC
 
 > Takuya Miyauchi, Masayuki Asahara, Natsuko Nakagawa, Sachi Kato (2017) "Information-Structure Annotation for the 'Balanced Corpus of Contemporary Written Japanese'." In: Hasida K., Pa W. (eds) Computational Linguistics. PACLING 2017. Communications in Computer and Information Science, vol 781. Springer, Singapore. https://doi.org/10.1007/978-981-10-8438-6_13
 
+- [Masayuki Asahara (2017), "Between Reading Time and Information Structure", PACLIC 31, pp.15–24.](https://aclanthology.org/Y17-1006/)
+- [Masayuki Asahara, Satoshi Nambu, Shin-Ichiro Sano (2018), "Predicting Japanese Word Order in Double Object Constructions", CogACLL 2018, pp.36–40.](https://aclanthology.org/W18-2805/)
+
+
 ### 翻訳データ
 - BCCWJ-Trans は『中納言』ダウンロードサイト（<https://bccwj-data.ninjal.ac.jp/>）から得てください。
 
@@ -373,6 +459,5 @@ BCCWJ コアデータサンプルのアノテーション優先順序です。BC
 - BCCWJ-SUMM は『中納言』ダウンロードサイト（<https://bccwj-data.ninjal.ac.jp/>）から得てください。
 
 > 浅原正幸・杉真緒・柳野祥子 (2015)「BCCWJ-SUMM：『現代日本語書き言葉均衡コーパス』を元文書とした要約文書コーパス」第 7 回コーパス日本語学ワークショップ予稿集, pp.285–292.
-
 
 
