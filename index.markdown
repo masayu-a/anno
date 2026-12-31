@@ -1,9 +1,9 @@
 ---
-layout: home
-title: Index
+layout: anno
+anno_home: true
+title: アノテーションデータ
 ---
 
-# アノテーションデータ
 
 ## 概要
 [国立国語研究所](https://www.ninjal.ac.jp/)のアノテーションプロジェクトの成果物を公開する Web ページです。

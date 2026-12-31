@@ -2,7 +2,7 @@
 # Feel free to add content and custom Front Matter to this file.
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
-layout: home
+layout: anno
 title: NINJAL2(2009-2015)
 ---
 # 「コーパスアノテーションの基礎研究」 : Basic Research on Corpus Annotation
