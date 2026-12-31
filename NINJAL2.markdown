@@ -47,7 +47,7 @@ BCCWJコアデータサンプルのアノテーション優先順序です。BCC
 
 - [BCCWJ-NDC](https://github.com/masayu-a/BCCWJ-NDC)
 
-> 加藤 祥・森山 奈々美・浅原 正幸 (2019) 「『現代日本語書き言葉均衡コーパス』書籍サンプルのNDC情報増補」『言語資源活用ワークショップ2019 発表論文集』, pp.155-160
+> 加藤 祥・森山 奈々美・浅原 正幸 (2019) 「『現代日本語書き言葉均衡コーパス』書籍サンプルのNDC情報増補」『言語資源活用ワークショップ2019 発表論文集』, pp.155-160 <span class="anno-paper-data" hidden data-title="『現代日本語書き言葉均衡コーパス』書籍サンプルのNDC情報増補" data-meta="加藤ほか · 2019 · 言語資源活用WS"></span>
 
 ---
 
@@ -61,7 +61,7 @@ BCCWJコアデータサンプルのアノテーション優先順序です。BCC
 
 - BCCWJ_AUX-1.0.0.zip [『中納言』ダウンロードサイト](https://bccwj-data.ninjal.ac.jp/)から得てください。
 
-> 小山田由紀・柏野和佳子・前川喜久雄 (2012)．「助動詞レル・ラレルへの意味アノテーション作業経過報告」 第 2 回コーパス日本語学ワークショップ予稿集．p.p.59-68.
+> 小山田由紀・柏野和佳子・前川喜久雄 (2012)．「助動詞レル・ラレルへの意味アノテーション作業経過報告」 第 2 回コーパス日本語学ワークショップ予稿集．p.p.59-68. <span class="anno-paper-data" hidden data-title="助動詞レル・ラレルへの意味アノテーション作業経過報告" data-meta="小山田ほか · 2012 · コーパス日本語学WS"></span>
 
 ---
 
@@ -71,7 +71,7 @@ BCCWJコアデータサンプルのアノテーション優先順序です。BCC
 
 - [BCCWJ-WLSP](https://github.com/masayu-a/BCCWJ-WLSP) に同梱されています。
 
-> 加藤 祥・浅原 正幸・山崎 誠 (2019) 「『現代日本語書き言葉均衡コーパス』新聞・書籍・雑誌データの助動詞に対する用法情報付与」『日本語学会2019年度春季大会』, pp. 169-174.
+> 加藤 祥・浅原 正幸・山崎 誠 (2019) 「『現代日本語書き言葉均衡コーパス』新聞・書籍・雑誌データの助動詞に対する用法情報付与」『日本語学会2019年度春季大会』, pp. 169-174. <span class="anno-paper-data" hidden data-title="『現代日本語書き言葉均衡コーパス』新聞・書籍・雑誌データの助動詞に対する用法情報付与" data-meta="加藤ほか · 2019 · 日本語学会"></span>
 
 
 ---
@@ -80,7 +80,7 @@ BCCWJコアデータサンプルのアノテーション優先順序です。BCC
 
 - [BCCWJ-WLSP](https://github.com/masayu-a/BCCWJ-WLSP)
 
-> 加藤 祥・浅原 正幸・山崎 誠 (2019) 「分類語彙表番号を付与した『現代日本語書き言葉均衡コーパス』の書籍・新聞・雑誌データ」 『日本語の研究』 vol. 15, No. 2, pp. 134-141.
+> 加藤 祥・浅原 正幸・山崎 誠 (2019) 「分類語彙表番号を付与した『現代日本語書き言葉均衡コーパス』の書籍・新聞・雑誌データ」 『日本語の研究』 vol. 15, No. 2, pp. 134-141. <span class="anno-paper-data" hidden data-title="分類語彙表番号を付与した『現代日本語書き言葉均衡コーパス』の書籍・新聞・雑誌データ" data-meta="加藤ほか · 2019 · 日本語の研究"></span>
 
 ---
 
@@ -106,7 +106,7 @@ BCCWJコアデータサンプルのアノテーション優先順序です。BCC
 - [UD Japanese-Modern](https://github.com/UniversalDependencies/UD_Japanese-Modern)
 - [UD Japanese-KTC](https://github.com/UniversalDependencies/UD_Japanese-KTC)
 
-> 浅原正幸・金山博・宮尾祐介・田中貴秋・大村舞・村脇有吾・松本裕治 (2019), Universal Dependencies 日本語コーパス, 『自然言語処理』, vol. 26, no. 1, pp.3-36.  https://doi.org/10.5715/jnlp.26.3
+> 浅原正幸・金山博・宮尾祐介・田中貴秋・大村舞・村脇有吾・松本裕治 (2019), Universal Dependencies 日本語コーパス, 『自然言語処理』, vol. 26, no. 1, pp.3-36.  <https://doi.org/10.5715/jnlp.26.3> <span class="anno-paper-data" hidden data-title="Universal Dependencies 日本語コーパス" data-meta="浅原ほか · 2019 · 自然言語処理"></span>
 
 ### 関連パーザ
 
@@ -119,11 +119,11 @@ BCCWJコアデータサンプルのアノテーション優先順序です。BCC
 
 - [BCCWJ-DepParaPAS](https://github.com/masayu-a/BCCWJ-DepParaPAS)
 
-> 浅原 正幸・松本 裕治 (2018),『現代日本語書き言葉均衡コーパス』に対する文節係り受け・並列構造アノテーション, 『自然言語処理』, 25巻4号, pp.331-356, https://doi.org/10.5715/jnlp.25.331
+> 浅原 正幸・松本 裕治 (2018),『現代日本語書き言葉均衡コーパス』に対する文節係り受け・並列構造アノテーション, 『自然言語処理』, 25巻4号, pp.331-356, <https://doi.org/10.5715/jnlp.25.331> <span class="anno-paper-data" hidden data-title="『現代日本語書き言葉均衡コーパス』に対する文節係り受け・並列構造アノテーション" data-meta="浅原・松本 · 2018 · 自然言語処理"></span>
 
 - [UD-Japanese-GSDPUD-CaboCha](https://github.com/masayu-a/UD_Japanese-GSDPUD-CaboCha)
 
-> 松田 寛・若狭 絢・山下 華代・大村 舞・浅原 正幸 (2020), 「UD Japanese GSD の再整備と固有表現情報付与」, 言語処理学会第26回年次大会, p.133-136.
+> 松田 寛・若狭 絢・山下 華代・大村 舞・浅原 正幸 (2020), 「UD Japanese GSD の再整備と固有表現情報付与」, 言語処理学会第26回年次大会, p.133-136. <span class="anno-paper-data" hidden data-title="UD Japanese GSD の再整備と固有表現情報付与" data-meta="松田ほか · 2020 · NLP2020"></span>
 
 ---
 
@@ -149,9 +149,9 @@ BCCWJコアデータサンプルのアノテーション優先順序です。BCC
 
 - [BCCWJ-DepParaPAS](https://github.com/masayu-a/BCCWJ-DepParaPAS)
 
-> 植田禎子ほか. "『現代日本語書き言葉均衡コーパス』に対する述語項構造・アノテーション." 第8回コーパス日本語学ワークショップ予稿集 (2015): 205-214. https://www.ninjal.ac.jp/event/specialists/project-meeting/files/JCLWorkshop_no8_papers/JCLWorkshop_No.8_24.pdf
+> 植田禎子ほか. "『現代日本語書き言葉均衡コーパス』に対する述語項構造・アノテーション." 第8回コーパス日本語学ワークショップ予稿集 (2015): 205-214. <https://www.ninjal.ac.jp/event/specialists/project-meeting/files/JCLWorkshop_no8_papers/JCLWorkshop_No.8_24.pdf> <span class="anno-paper-data" hidden data-title="『現代日本語書き言葉均衡コーパス』に対する述語項構造・アノテーション." data-meta="植田ほか · 2015 · コーパス日本語学WS"></span>
 
-> 浅原正幸，大村舞．"BCCWJ-DepParaPAS:『現代日本語書き言葉均衡コーパス』係り受け・並列構造と述語項構造・共参照アノテーションの重ね合わせと可視化" 言語処理学会第22回年次大会発表論文集 (2016): 489--492. http://www.anlp.jp/proceedings/annual_meeting/2016/pdf_dir/P12-2.pdf
+> 浅原正幸，大村舞．"BCCWJ-DepParaPAS:『現代日本語書き言葉均衡コーパス』係り受け・並列構造と述語項構造・共参照アノテーションの重ね合わせと可視化" 言語処理学会第22回年次大会発表論文集 (2016): 489--492. <http://www.anlp.jp/proceedings/annual_meeting/2016/pdf_dir/P12-2.pdf> <span class="anno-paper-data" hidden data-title="BCCWJ-DepParaPAS:『現代日本語書き言葉均衡コーパス』係り受け・並列構造と述語項構造・共参照アノテーションの重ね合わせと可視化" data-meta="浅原・大村 · 2016 · NLP2016"></span>
 
 ---
 ## 節境界アノテーション
@@ -163,7 +163,7 @@ BCCWJコアデータサンプルのアノテーション優先順序です。BCC
 
 - BCCWJ-ToriClause [『中納言』ダウンロードサイト](https://bccwj-data.ninjal.ac.jp/)から得てください。
 
-> Satomi Matsumoto, Masayuki Asahara, Setsuko Arita (2018), Japanese clause classification annotation on the 'Balanced Corpus of Contemporary Written Japanese', The 13th Workshop on Asian Language Resources, http://lrec-conf.org/workshops/lrec2018/W29/pdf/4_W29.pdf
+> Satomi Matsumoto, Masayuki Asahara, Setsuko Arita (2018), Japanese clause classification annotation on the 'Balanced Corpus of Contemporary Written Japanese', The 13th Workshop on Asian Language Resources, <http://lrec-conf.org/workshops/lrec2018/W29/pdf/4_W29.pdf> <span class="anno-paper-data" hidden data-title="Japanese clause classification annotation on the &#x27;Balanced Corpus of Contemporary Written Japanese&#x27;" data-meta="Matsumoto et al. · 2018 · Asian Language Resources"></span>
 
 ---
 ## BCCWJ 名詞述語文アノテーションデータ
@@ -176,7 +176,7 @@ BCCWJコアデータサンプルのアノテーション優先順序です。BCC
 - [BCCWJ-EyeTrack](https://github.com/masayu-a/BCCWJ-EyeTrack)
 -  [『中納言』ダウンロードサイト](https://bccwj-data.ninjal.ac.jp/)
 
-> 浅原正幸・小野創・宮本エジソン正 (2019)，BCCWJ-EyeTrack --『現代日本語書き言葉均衡コーパス』に対する読み時間付与とその分析--, 言語研究, 156巻, pp.67-96. https://doi.org/10.11435/gengo.156.0_67
+> 浅原正幸・小野創・宮本エジソン正 (2019)，BCCWJ-EyeTrack --『現代日本語書き言葉均衡コーパス』に対する読み時間付与とその分析--, 言語研究, 156巻, pp.67-96. <https://doi.org/10.11435/gengo.156.0_67> <span class="anno-paper-data" hidden data-title="BCCWJ-EyeTrack —『現代日本語書き言葉均衡コーパス』に対する読み時間付与とその分析" data-meta="浅原ほか · 2019 · 言語研究"></span>
 
 ---
 ## 拡張固有表現アノテーション
@@ -188,23 +188,23 @@ BCCWJコアデータサンプルのアノテーション優先順序です。BCC
 
 - BCCWJ-EME [『中納言』ダウンロードサイト](https://bccwj-data.ninjal.ac.jp/)から得てください。
 
-> 松吉 俊, 江口 萌, 佐尾 ちとせ, 村上 浩司, 乾 健太郎, 松本 裕治. テキスト情報分析のための判断情報アノテーション. 電子情報通信学会論文誌D, Vol. J93-D, No. 6, pp. 705-713, 2010.
+> 松吉 俊, 江口 萌, 佐尾 ちとせ, 村上 浩司, 乾 健太郎, 松本 裕治. テキスト情報分析のための判断情報アノテーション. 電子情報通信学会論文誌D, Vol. J93-D, No. 6, pp. 705-713, 2010. <span class="anno-paper-data" hidden data-title="テキスト情報分析のための判断情報アノテーション" data-meta="松吉ほか · 2010 · 電子情報通信学会論文誌D"></span>
 
 ---
 ## 否定の焦点情報アノテーション
 
 - BCCWJ-NEG [『中納言』ダウンロードサイト](https://bccwj-data.ninjal.ac.jp/)から得てください。
 
-> 松吉 俊. 否定の焦点情報アノテーション. 自然言語処理, Vol. 21, No. 2, pp. 249-270, 2014. https://www.jstage.jst.go.jp/article/jnlp/21/2/21_249/_pdf
+> 松吉 俊. 否定の焦点情報アノテーション. 自然言語処理, Vol. 21, No. 2, pp. 249-270, 2014. <https://www.jstage.jst.go.jp/article/jnlp/21/2/21_249/_pdf> <span class="anno-paper-data" hidden data-title="否定の焦点情報アノテーション" data-meta="松吉 · 2014 · 自然言語処理"></span>
 
 ---
 ## 情報構造アノテーション
 
 - [BCCWJ-Infostr](https://github.com/masayu-a/BCCWJ-Infostr)
 
-> 宮内拓也・浅原正幸・中川奈津子・加藤祥 (2018) 「『現代日本語書き言葉均衡コーパス』への情報構造アノテーションとその分析」 『国立国語研究所論集』 第16号, pp. 19-33. https://doi.org/10.15084/00001606
+> 宮内拓也・浅原正幸・中川奈津子・加藤祥 (2018) 「『現代日本語書き言葉均衡コーパス』への情報構造アノテーションとその分析」 『国立国語研究所論集』 第16号, pp. 19-33. <https://doi.org/10.15084/00001606> <span class="anno-paper-data" hidden data-title="『現代日本語書き言葉均衡コーパス』への情報構造アノテーションとその分析" data-meta="宮内ほか · 2018 · 国立国語研究所論集"></span>
 
-> Takuya Miyauchi, Masayuki Asahara, Natsuko Nakagawa, Sachi Kato (2017), Information-Structure Annotation for the "Balanced Corpus of Contemporary Written Japanese". In: Hasida K., Pa W. (eds) Computational Linguistics. PACLING 2017. Communications in Computer and Information Science, vol 781. Springer, Singapore, https://doi.org/10.1007/978-981-10-8438-6_13
+> Takuya Miyauchi, Masayuki Asahara, Natsuko Nakagawa, Sachi Kato (2017), Information-Structure Annotation for the "Balanced Corpus of Contemporary Written Japanese". In: Hasida K., Pa W. (eds) Computational Linguistics. PACLING 2017. Communications in Computer and Information Science, vol 781. Springer, Singapore, <https://doi.org/10.1007/978-981-10-8438-6_13> <span class="anno-paper-data" hidden data-title="Information-Structure Annotation for the &quot;Balanced Corpus of Contemporary Written Japanese&quot;" data-meta="Miyauchi et al. · 2017 · PACLING"></span>
 
 ---
 ## 翻訳データ
@@ -216,7 +216,7 @@ BCCWJコアデータサンプルのアノテーション優先順序です。BCC
 
 - BCCWJ-SUMM [『中納言』ダウンロードサイト](https://bccwj-data.ninjal.ac.jp/)から得てください。
 
-> 浅原正幸，杉真緒，柳野祥子. "BCCWJ-SUMM：『現代日本語書き言葉均衡コーパス』を元文書とした要約文書コーパス." 第7回コーパス日本語学ワークショップ予稿集 (2015): 285-292.
+> 浅原正幸，杉真緒，柳野祥子. "BCCWJ-SUMM：『現代日本語書き言葉均衡コーパス』を元文書とした要約文書コーパス." 第7回コーパス日本語学ワークショップ予稿集 (2015): 285-292. <span class="anno-paper-data" hidden data-title="BCCWJ-SUMM：『現代日本語書き言葉均衡コーパス』を元文書とした要約文書コーパス." data-meta="浅原ほか · 2015 · コーパス日本語学WS"></span>
 
 ---
 ## [国立国語研究所](https://www.ninjal.ac.jp/)基幹型共同研究プロジェクト[「コーパスアノテーションの基礎研究」(H21(2009)年10月～H27(2015)年9月)](https://www.ninjal.ac.jp/research/project/a/anotation/) の成果物一覧

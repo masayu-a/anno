@@ -23,7 +23,7 @@ ___
 - [spaCy](https://spacy.io/)
 - [GiNZA](https://megagonlabs.github.io/ginza/)
 - 論文
-    - [『Universal Dependencies 日本語コーパス』JNLP 26(1) (2019)](https://doi.org/10.5715/jnlp.26.3)	
+    - [『Universal Dependencies 日本語コーパス』JNLP 26(1) (2019)](https://doi.org/10.5715/jnlp.26.3) <span class="anno-paper-data" hidden data-title="Universal Dependencies 日本語コーパス" data-meta="2019 · 自然言語処理"></span>
 
 ## 意味班
 

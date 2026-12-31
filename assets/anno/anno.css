@@ -73,3 +73,30 @@ a[href^="https://github.com/"]::before{content:"";display:inline-block;width:16p
 
 [hidden]{display:none!important}
 .article :target{background:#f0f7f8;outline:2px solid #86b8c2;outline-offset:4px}
+
+/* Destination labels, not third-party logos. All DOI resolvers use the same label. */
+a:is([href^="https://doi.org/"],[href^="http://doi.org/"],[href^="https://dx.doi.org/"],[href^="http://dx.doi.org/"]):not(.doi-badge):not(.paper-link)::after,
+a:is([href^="https://aclanthology.org/"],[href^="http://aclanthology.org/"],[href^="https://www.aclanthology.org/"]):not(.paper-link)::after,
+a:is([href$=".pdf"],[href$="/_pdf"]):not(.paper-link):not([href^="https://github.com/"]):not([href^="https://aclanthology.org/"])::after{
+  display:inline-block;vertical-align:.08em;margin-left:.4em;padding:0 .4em;
+  border:1px solid #afcbd4;border-radius:4px;background:#edf6f8;color:#16596c;
+  font-size:10px;font-weight:700;line-height:1.55;letter-spacing:.015em;text-decoration:none;white-space:nowrap;
+}
+a:is([href^="https://doi.org/"],[href^="http://doi.org/"],[href^="https://dx.doi.org/"],[href^="http://dx.doi.org/"]):not(.doi-badge):not(.paper-link)::after{content:"DOI"}
+a:is([href^="https://doi.org/10.5281/zenodo."],[href^="http://doi.org/10.5281/zenodo."]):not(.doi-badge):not(.paper-link)::after{content:"Zenodo DOI"}
+a:is([href^="https://aclanthology.org/"],[href^="http://aclanthology.org/"],[href^="https://www.aclanthology.org/"]):not(.paper-link)::after{content:"ACL Anthology";background:#f8eeee;border-color:#dbb5b5;color:#8c3838}
+a:is([href$=".pdf"],[href$="/_pdf"]):not(.paper-link):not([href^="https://github.com/"]):not([href^="https://aclanthology.org/"])::after{content:"PDF";background:#f4f6f8;border-color:#c6ced8;color:#526279}
+.article li.has-paper{margin:5px 0}
+.article blockquote.paper-quote{margin:5px 0 9px;padding:0;background:none;border:0;color:inherit}
+.paper-entry{margin:0;padding:9px 12px 8px;border-left:2px solid #d2e2e9;background:#fafcfd;border-radius:0 5px 5px 0;scroll-margin-top:94px}
+.paper-title{font-size:14px;font-weight:650;line-height:1.55;color:var(--navy);overflow-wrap:anywhere}
+.paper-meta{display:flex;flex-wrap:wrap;align-items:center;gap:5px 8px;color:var(--muted);font-size:12px;line-height:1.55;margin-top:4px}
+.paper-link{display:inline-flex;align-items:center;white-space:nowrap;border:1px solid #afcbd4;border-radius:4px;background:#edf6f8;color:#16596c;padding:1px 6px;font-size:11px;font-weight:700;text-decoration:none}
+.paper-link[href*="aclanthology.org/"]{background:#f8eeee;border-color:#dbb5b5;color:#8c3838}
+.paper-link[href$=".pdf"],.paper-link[href$="/_pdf"]{background:#f4f6f8;border-color:#c6ced8;color:#526279}
+.paper-link:hover{text-decoration:underline}
+.paper-details{margin-top:3px;font-size:12px;line-height:1.6;color:var(--muted)}
+.paper-details summary{cursor:pointer;width:max-content;color:var(--blue)}
+.paper-full{margin:6px 0 2px;padding:8px 10px;background:#fff;border:1px solid var(--line);border-radius:4px;overflow-wrap:anywhere}
+@media(max-width:700px){.paper-entry{padding:8px 9px;scroll-margin-top:16px}.paper-title{font-size:13px}.paper-meta{font-size:11px}}
+@media print{.paper-details{display:block}.paper-details>.paper-full{display:block}}
